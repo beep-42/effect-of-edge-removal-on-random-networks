@@ -1,9 +1,9 @@
 
-# Simulated Road Network: Edge Removal Impact Analysis
-Overview written by copylot, see the paper for human generated text ;)
+# Simulated Networks: Edge Removal Impact Analysis
+
 ## Overview
 
-This project investigates the hypothesis that removing an edge from a graph can have **equivalent effects on traversal times** for multiple agents navigating the network. Rather than adding edges, this simulation removes them to study the impact on agent transit times across a road network.
+This project investigates the hypothesis that removing an edge from a graph can have **equivalent effects on traversal times** for multiple agents navigating the network. Rather than adding edges, this simulation removes them to study the impact on agent transit times across a road network, but this should in principle apply also to biological or social networks.
 
 ## Project Concept
 
